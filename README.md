@@ -4,7 +4,7 @@ Estudante de Análise e Desenvolvimento de Sistemas, pragmático e focado em apr
 
 - 🎯 **Foco Atual:** Desenvolvimento Backend com **Java**, **Programação Orientada a Objetos (POO)** e **Banco de Dados**
 - 🛠️ **Conhecimentos e Práticas:** Java, JavaScript, Node.js, SQLite, HTML, CSS, Git, GitHub e ferramentas modernas de desenvolvimento assistido por IA
-- 🚀 **Projeto em Destaque:** [BankChain Java](https://github.com/Isaias-Evaristo/bank-chain-java) — Sistema bancário modular em Java com POO, controle de transações com `ArrayList` e arquitetura voltada para Blockchain
+- 🚀 **Projeto em Destaque:** [BankChain Java](https://bank-chain-java.onrender.com) — Sistema bancário modular em Java com POO, controle de transações com `ArrayList` e arquitetura voltada para Blockchain
 
 ### Projetos
 
