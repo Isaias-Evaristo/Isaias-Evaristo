@@ -2,7 +2,7 @@
 
 Estudante de Análise e Desenvolvimento de Sistemas, pragmático e focado em aprender construindo na prática e gerando valor real através da tecnologia.
 
-- 🎯 **Foco Atual:** Desenvolvimento Mobile com **Flutter/Dart** e ferramentas web com **JavaScript**
+- 🎯 **Foco Atual:** Desenvolvimento de Software — construindo projetos práticos com **Flutter/Dart** e **JavaScript**
 - 🛠️ **Conhecimentos e Práticas:** Flutter, Dart, JavaScript, HTML, CSS, Java, Git e GitHub
 
 ---
