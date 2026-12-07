@@ -33,10 +33,10 @@ Evolução do visualizador 2D. Interpreta os eixos X, Y e Z, desenha a trajetór
 
 ### 🔧 Visualizador CNC 2D — Trajetória no Plano
 
-Ferramenta web que converte código G em trajetória 2D interativa. Ao selecionar uma linha do programa, destaca o movimento correspondente com suas coordenadas de início e fim.
+Ferramenta web que converte código G em trajetória 2D interativa. Interpreta os eixos X, Y e Z, destaca o movimento selecionado e usa cores para indicar a profundidade — vermelho para Z negativo, verde para Z positivo e cinza para Z zero.
 
 <p align="center">
-  <img src="https://github.com/Isaias-Evaristo/visualizador-cnc/blob/main/assets/demo.gif?raw=true" width="600">
+  <img src="https://github.com/Isaias-Evaristo/visualizador-cnc/blob/main/assets/demo-final.gif?raw=true" width="600">
 </p>
 
 🔗 [Ver repositório](https://github.com/Isaias-Evaristo/visualizador-cnc)
